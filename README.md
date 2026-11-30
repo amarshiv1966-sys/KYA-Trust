@@ -1,6 +1,6 @@
 # KYA-Trust
 
-Team Versae (Kartik Acharya, Prachi Kumawat) · Perfios x Techfest IIT Bombay, Theme 2, Problem 2: Know Your Agent.
+Team Vesta (Kartik Acharya, Prachi Kumawat, Abhishek Ojha, Anant Parmar) · Perfios x Techfest IIT Bombay, Theme 2, Problem 2: Know Your Agent.
 
 For each banking session, KYA-Trust says who is acting (human, scripted bot or LLM agent), gives an
 explainable Agent Trust Score (0–100), and recommends allow, step-up, hold or block before money moves.
